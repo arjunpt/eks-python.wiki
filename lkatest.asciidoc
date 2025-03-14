@@ -6,3 +6,6 @@
 
 [.no-header]
 == check
+
+__NOTOC__
+== My Heading ==
